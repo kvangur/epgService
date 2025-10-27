@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>XML TV — Просмотрщик каналов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" role="main">
+  <section class="controls">
+    <button id="loadBtn">Загрузить список каналов</button>
+    <div style="flex:1"></div>
+    <input id="search" class="search" type="text" placeholder="Поиск по названию" />
+    <select id="sort">
+      <option value="name_asc">Сорт: имя ↑</option>
+      <option value="name_desc">Сорт: имя ↓</option>
+    </select>
+  </section>
+
+  <div class="date-row">
+    <label for="weekPicker" class="hint">Неделя (только понедельники):</label>
+    <input id="weekPicker" type="date" />
+  </div>
+
+  <section style="margin-bottom:8px;">
+    <div id="statusLine" class="status">Готов.</div>
+    <div style="margin-top:6px;">
+      <div class="loader"><i id="loaderBar"></i></div>
+    </div>
+  </section>
+
+  <section>
+    <div id="list" class="list"></div>
+    <div id="sentinel" style="height:18px"></div>
+  </section>
+
+  <div class="footer">
+    <div id="summary">Каналов: 0</div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
